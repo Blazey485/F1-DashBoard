@@ -25,16 +25,16 @@ const LeaderBoard = () => {
 	};
 
 	return (
-		<div className="">
-			<div className="Drivers max-w-2xl bg-zinc-950 p-2">
+		<div className="flex">
+			<div className="Drivers max-w-2xl bg-zinc-950 p-2 ">
 				{masterLD.map((Champions) => (
 					<Standing
 						key={Champions.position}
 						apiData={Champions}
 					/>
 				))}
-				<Constructors />
 			</div>
+			<Constructors />
 		</div>
 	);
 };
